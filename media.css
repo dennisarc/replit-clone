@@ -1,0 +1,192 @@
+
+@media (min-width:600px){
+    .topsection{
+        align-items: center;
+        display:flex;
+    }
+    .topsectionimg{
+        border-radius: 12px;
+    }
+    .topsectionlast{
+        align-items: center;
+    }
+    .fortunecontent{
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .fortuneflex{
+        align-items: center;
+    }
+    .meetreplitcontent{
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .meetreplitlargecontent{
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+    .whitecontainerflex{
+        text-align: center;
+    }
+    .ssocontainergrid{
+        gap: 54px;
+    }
+    .ssofirstcontainer{
+        grid-column: span 1 / span 1;
+    }
+    .footergrid{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .getstartedcontent{
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+}
+@media(min-width:800px){
+    .footerscrollalign{
+        display: flex;
+        gap: 8px;
+    }
+    .copyright{
+        margin-top: 0;
+    }
+    .fortunecontent{
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 36px;
+        line-height: 42px;
+        letter-spacing: -1.8px;
+    }
+    .fortunecontentsmall{
+        font-size: 20px;
+        line-height: 28px;
+    }
+    .ssocontainer{
+        padding-left: 0;
+        padding-right: 0;display: grid;
+        grid-template-columns: repeat(8, minmax(0px ,1fr));
+    }
+    .ssocontainergrid{
+        grid-column-start: 2;
+        grid-column: span 6/ span 6;
+    }
+    .ssofirstcontainer{
+        margin-bottom: 0;
+        grid-template-columns: none;
+    }
+    .slideflex{
+        gap: 25px;
+    }
+    .replitgentfirstimg{
+        grid-template-columns: repeat(8, minmax(0,1fr));
+        display: grid;
+        padding-left: 0;
+        padding-right: 0;
+    }
+}   
+@media (min-width:900px){
+    .spacesection1{
+        height: 24px;
+    }
+    .topsectionimg{
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+    .topsectionimg:before{
+        left:-125px;
+        transform: translateX(-50%);
+        height: 300px;
+        width: 250px;
+        top: 8%;
+        background-size: cover;
+        mask-image: linear-gradient(270deg, rgba(0, 0, 0, .2) 0, black);;
+    }
+    .topsectionimg:after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 250px;
+    height: 300px;
+    max-height: 90%;
+    background: url(https://storage.googleapis.com/replit-cdn/dotcom/hero-app-stack.png);
+    background-size: cover;
+    transform: translateY(-50%);
+    opacity: 0;
+    right: -250px;
+    }
+}
+@media(min-width: 1000px){
+    .bannernav{
+        display: none;
+    }
+    .bannerbuttons{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4px;
+        display: flex;
+    }
+    .banner1button{
+        position: relative;
+        font-size: 14px;
+        line-height: 20px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        padding-left: 8px;
+        padding-right: 8px;
+        border-radius: 6px;
+        justify-content: space-between;
+        align-items: center;
+        display: flex;
+        background-color: transparent;
+        color: #f1f3f4;
+        cursor: pointer;
+        text-transform: none;
+        border: 0px solid;
+    }
+    .banner1buttonlog{
+        position: relative;
+        font-size: 14px;
+        line-height: 20px;
+        padding:8px 8px 8px 8px;
+        border-radius: 6px;
+        justify-content: space-between;
+        align-items: center;
+        width: max-content;
+        display: flex;
+        background-color: transparent;
+        color: #f1f3f4;
+        cursor: pointer;
+        text-transform: none;
+        border: 0px solid;
+    }
+    .banner1buttonsign{
+        position: relative;
+        font-size: 14px;
+        line-height: 20px;
+        padding: 8px 8px 8px 8px;
+        width: 80px;
+        text-align: center;
+        border-radius: 6px;
+        align-items: center;
+        background-color: #1b252b;
+        color: #f1f3f4;
+        cursor: pointer;
+        text-transform: none;
+        border: 0px solid;
+    }
+
+}
+@media(min-width: 1200px){
+    .footergrid{
+        grid-template-columns: repeat(6,minmax(0,1fr));
+    }
+    .replitagentfirstimg{
+        max-width: 1920px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
